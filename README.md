@@ -2,6 +2,9 @@
 
 <a href="https://github.com/actions/javascript-action/actions"><img alt="javscript-action status" src="https://github.com/actions/javascript-action/workflows/units-test/badge.svg"></a>
 
+> [!WARNING]
+> This project has been archived. Try [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) or [mislav/bump-homebrew-formula-action](https://github.com/mislav/bump-homebrew-formula-action) instead!
+
 ## Usage
 
 You can now consume the action by referencing the main branch
